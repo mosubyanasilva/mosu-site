@@ -17,6 +17,15 @@
   <link rel="stylesheet" href="assets/css/home.css">
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <path id="ring" d="M 70,70 m -54,0 a 54,54 0 1,1 108,0 a 54,54 0 1,1 -108,0"/>
+      <clipPath id="blob" clipPathUnits="objectBoundingBox">
+        <path d="M.52,.02 C.74,.0 .95,.14 .98,.39 C1,.62 .9,.86 .66,.96 C.43,1.04 .16,.95 .06,.72 C-.04,.5 .03,.24 .2,.11 C.3,.04 .41,.03 .52,.02Z"/>
+      </clipPath>
+    </defs>
+  </svg>
+
   <header class="nav" id="nav">
     <a class="nav-logo" href="index.html" aria-label="MOSU by Ana Silva, home">
       <img class="logo-light" src="assets/images/mosu-logo-white.png" alt="MOSU by Ana Silva" width="621" height="211">
@@ -33,128 +42,109 @@
   </header>
 
   <main>
-    <!-- HERO -->
+    <!-- HERO: a single round moss piece, the headline running across it -->
     <section class="hero">
-      <img class="hero-img" src="assets/images/moss-interior-red.webp" alt="Large round preserved moss wall piece in a bright Miami interior" fetchpriority="high">
-      <div class="hero-shade"></div>
-      <div class="hero-inner container">
-        <p class="kicker">Preserved moss studio · Miami</p>
-        <h1>Moss that stays<br><em>perfect.</em></h1>
-        <p class="hero-sub">Real preserved moss walls, logo signs and art, handmade in Miami by Ana Silva. No watering, no sunlight, no maintenance.</p>
-        <div class="hero-actions">
-          <a class="btn" href="commission.html">Request a quote</a>
-          <a class="btn btn-ghost" href="#work">See the work</a>
-        </div>
+      <div class="hero-orb" data-speed="-0.08">
+        <img src="assets/images/moss-texture.webp" alt="A round preserved moss piece in a clay frame" fetchpriority="high">
       </div>
-      <div class="strip" aria-label="Why preserved moss">
-      <ul class="container strip-list">
-        <li><strong>100% real moss</strong><span>Naturally preserved, soft to the touch</span></li>
-        <li><strong>No water, no sun</strong><span>Nothing to water, trim or feed</span></li>
-        <li><strong>Made to measure</strong><span>Your size, shape, colors and logo</span></li>
-        <li><strong>Handmade in Miami</strong><span>Designed and built in our studio</span></li>
-      </ul>
+      <div class="badge hero-badge" aria-hidden="true">
+        <svg viewBox="0 0 140 140"><text><textPath href="#ring">Preserved moss · Handmade in Miami · </textPath></text></svg>
+        <span>✺</span>
       </div>
-    </section>
-
-    <!-- SERVICES -->
-    <section class="section" id="services">
-      <div class="container">
-        <header class="section-head">
-          <p class="kicker">What we make</p>
-          <h2>Made for your wall.<br><em>Built to stay green.</em></h2>
-        </header>
-        <div class="services">
-          <article class="service">
-            <div class="service-img"><img src="assets/images/moss-gallery-real-v2.webp" alt="Round preserved moss frames on a stone wall" loading="lazy"></div>
-            <p class="service-num">01</p>
-            <h3>Moss art</h3>
-            <p>Round and custom-framed pieces in the colors of your room. Art that softens a space the moment you walk in.</p>
-          </article>
-          <article class="service">
-            <div class="service-img"><img src="assets/images/moss-texture.webp" alt="Close-up of a lush preserved moss wall" loading="lazy"></div>
-            <p class="service-num">02</p>
-            <h3>Moss walls</h3>
-            <p>Full walls for lobbies, offices and restaurants. Instantly calmer, quieter and greener, with no irrigation or grow lights.</p>
-          </article>
-          <article class="service">
-            <div class="service-img"><img src="assets/images/moss-detail.webp" alt="Detail of preserved moss texture" loading="lazy"></div>
-            <p class="service-num">03</p>
-            <h3>Logo signs</h3>
-            <p>Your logo in real moss, with acrylic lettering in your exact brand color. The reception sign guests stop to photograph.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- WORK -->
-    <section class="section section-tint" id="work">
-      <div class="container">
-        <header class="section-head section-head-row">
-          <div>
-            <p class="kicker">Selected work</p>
-            <h2>Every piece is<br><em>one of one.</em></h2>
+      <div class="hero-copy">
+        <h1><span>Moss</span><span class="ind">that stays</span><em>perfect.</em></h1>
+        <div class="hero-foot">
+          <p>Real preserved moss walls, logo signs and art, handmade in Miami by Ana Silva. No watering. No sunlight. No maintenance.</p>
+          <div class="actions">
+            <a class="btn btn-light" href="commission.html">Request a quote</a>
+            <a class="btn btn-ghost" href="#work">See the work</a>
           </div>
-          <a class="link" href="collections.html">View all moss works →</a>
-        </header>
-        <div class="gallery">
-          <figure class="g-a"><img src="assets/images/moss-navy-real-v2.webp" alt="Navy-framed moss piece in a living room" loading="lazy"><figcaption>Navy round · Residential</figcaption></figure>
-          <figure class="g-b"><img src="assets/images/moss-grey.webp" alt="Grey-framed moss piece on a concrete wall" loading="lazy"><figcaption>Sage on concrete</figcaption></figure>
-          <figure class="g-c"><img src="assets/images/botanical-piece-portrait.webp" alt="Sculptural botanical piece with moss and branches" loading="lazy"><figcaption>Botanical study</figcaption></figure>
-          <figure class="g-d"><img src="assets/images/moss-yellow.webp" alt="Yellow-framed moss piece, close up" loading="lazy"><figcaption>Saffron round</figcaption></figure>
-          <figure class="g-e"><img src="assets/images/botanical-detail.webp" alt="Moss with a white calla lily and branches" loading="lazy"><figcaption>Moss &amp; calla</figcaption></figure>
         </div>
       </div>
     </section>
 
-    <!-- PROCESS -->
-    <section class="section" id="process">
-      <div class="container process">
-        <div>
-        <header class="section-head">
-          <p class="kicker">How it works</p>
-          <h2>Three steps.<br><em>No guesswork.</em></h2>
-        </header>
-        <ol class="steps">
-          <li><span>01</span><h3>Send us your wall</h3><p>A photo, rough measurements and what you have in mind: a logo, a mood, a color.</p></li>
-          <li><span>02</span><h3>See it there first</h3><p>You get a photo-real render of the piece in your space, with a clear price and delivery date.</p></li>
-          <li><span>03</span><h3>We make it and hang it</h3><p>Ana builds it by hand in the Miami studio. We install it with hidden fixings. Nothing to maintain after.</p></li>
-        </ol>
-        </div>
-        <div class="process-img"><img src="assets/images/moss-gallery.webp" alt="Set of round moss pieces installed on a stone feature wall" loading="lazy"></div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Moss art</span><i>✺</i><span>Moss walls</span><i>✺</i><span>Logo signs</span><i>✺</i><span>Made to measure</span><i>✺</i>
+        <span>Moss art</span><i>✺</i><span>Moss walls</span><i>✺</i><span>Logo signs</span><i>✺</i><span>Made to measure</span><i>✺</i>
+      </div>
+    </div>
+
+    <!-- SERVICES: three shapes, three offers, staggered like pieces on a wall -->
+    <section class="screen services" id="services">
+      <header class="services-head reveal">
+        <h2>Made for your wall.<br><em>Built to stay green.</em></h2>
+      </header>
+      <article class="svc svc-1 reveal">
+        <div class="shape shape-circle" data-speed="0.05"><img src="assets/images/moss-yellow.webp" alt="Round moss art piece with a saffron frame" loading="lazy"></div>
+        <h3><sup>i.</sup> Moss art</h3>
+        <p>Round and custom-framed pieces in the colors of your room.</p>
+      </article>
+      <article class="svc svc-2 reveal">
+        <div class="shape shape-arch" data-speed="-0.04"><img src="assets/images/moss-gallery-real-v2.webp" alt="Moss pieces on a stone feature wall" loading="lazy"></div>
+        <h3><sup>ii.</sup> Moss walls</h3>
+        <p>Whole walls for lobbies, offices and restaurants. No irrigation, no grow lights.</p>
+      </article>
+      <article class="svc svc-3 reveal">
+        <div class="shape shape-blob" data-speed="0.07"><img src="assets/images/moss-detail.webp" alt="Detail of preserved moss texture" loading="lazy"></div>
+        <h3><sup>iii.</sup> Logo signs</h3>
+        <p>Your logo in real moss, lettering in your exact brand color.</p>
+      </article>
+    </section>
+
+    <!-- WORK: a hung collage, composed like a gallery wall -->
+    <section class="screen work" id="work">
+      <div class="work-title reveal">
+        <h2>Every piece<br>is <em>one<br>of one.</em></h2>
+        <a class="link" href="collections.html">All moss works →</a>
+      </div>
+      <div class="collage">
+        <figure class="c-arch" data-speed="-0.05"><img src="assets/images/moss-navy-real-v2.webp" alt="Navy-framed round moss piece in a living room" loading="lazy"><figcaption>Navy round, residential</figcaption></figure>
+        <figure class="c-circle" data-speed="0.09"><img src="assets/images/moss-grey.webp" alt="Sage-framed moss piece on concrete" loading="lazy"><figcaption>Sage on concrete</figcaption></figure>
+        <figure class="c-tall" data-speed="0.04"><img src="assets/images/botanical-piece-portrait.webp" alt="Sculptural botanical piece with moss and branches" loading="lazy"><figcaption>Botanical study</figcaption></figure>
+        <figure class="c-blob" data-speed="-0.1"><img src="assets/images/botanical-detail.webp" alt="Moss with a white calla lily" loading="lazy"></figure>
       </div>
     </section>
 
-    <!-- STUDIO -->
-    <section class="section section-tint" id="studio">
-      <div class="container studio">
-        <div class="studio-img"><img src="assets/images/ana-silva.webp" alt="Ana Silva, founder of MOSU, in her studio" loading="lazy"></div>
-        <div class="studio-copy">
-          <p class="kicker">The studio</p>
-          <h2>Ana Silva</h2>
-          <p class="lede">Ana grew up in Caracas, where nature wasn’t something you visited. It was where you lived.</p>
-          <p>MOSU is her way of bringing that closeness into the spaces we live and work in today. Every piece is designed for its wall and finished by her own hand, one at a time.</p>
-          <a class="link" href="ana-silva.html">Read her story →</a>
-        </div>
+    <!-- PROCESS: three steps strung along a vine -->
+    <section class="screen process" id="process">
+      <h2 class="reveal">Three steps.<br><em>No guesswork.</em></h2>
+      <svg class="vine" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M-20,520 C80,420 120,330 200,330 S450,90 600,90 S880,240 1000,240 S1160,140 1220,60"/></svg>
+      <ol class="steps">
+        <li class="st-1 reveal"><b>1</b><h3>Send us your wall</h3><p>A photo, rough measurements and what you have in mind: a logo, a mood, a color.</p></li>
+        <li class="st-2 reveal"><b>2</b><h3>See it there first</h3><p>A photo-real render of the piece in your space, with a clear price and delivery date.</p></li>
+        <li class="st-3 reveal"><b>3</b><h3>We make it and hang it</h3><p>Built by hand in the Miami studio. Installed with hidden fixings. Nothing to maintain.</p></li>
+      </ol>
+    </section>
+
+    <!-- STUDIO: her name, oversized, behind her portrait -->
+    <section class="screen studio" id="studio">
+      <p class="giant" aria-hidden="true"><span data-speed="0.05">Ana</span><em data-speed="-0.05">Silva</em></p>
+      <div class="studio-photo"><img src="assets/images/ana-silva.webp" alt="Ana Silva, founder of MOSU, in her studio" loading="lazy"></div>
+      <div class="studio-copy reveal">
+        <p class="quote">“In Caracas, nature wasn’t something you visited. It was where you lived.”</p>
+        <p>MOSU is Ana’s way of bringing that closeness into the rooms we live and work in. Every piece is designed for its wall and finished by her own hand, one at a time.</p>
+        <a class="link" href="ana-silva.html">Read her story →</a>
       </div>
     </section>
 
-    <!-- CTA -->
-    <section class="cta">
-      <img src="assets/images/moss-texture.webp" alt="" aria-hidden="true" loading="lazy">
-      <div class="cta-inner container">
-        <p class="kicker">Start a project</p>
-        <h2>Your wall is<br><em>waiting.</em></h2>
+    <!-- CTA: one big round piece -->
+    <section class="screen cta">
+      <div class="cta-orb"><img src="assets/images/moss-texture.webp" alt="" loading="lazy"></div>
+      <div class="badge cta-badge" aria-hidden="true">
+        <svg viewBox="0 0 140 140"><text><textPath href="#ring">Start a project · Start a project · </textPath></text></svg>
+        <span>✺</span>
+      </div>
+      <div class="cta-copy reveal">
+        <h2>Your wall<br>is <em>waiting.</em></h2>
         <p>Send a photo of the space. We’ll reply with ideas, a render and a quote.</p>
-        <div class="hero-actions">
-          <a class="btn btn-light" href="commission.html">Request a quote</a>
-          <a class="btn btn-ghost" href="mailto:studio@mosubyanasilva.com">studio@mosubyanasilva.com</a>
-        </div>
+        <a class="btn btn-light" href="commission.html">Request a quote</a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container footer-grid">
+    <div class="footer-grid">
       <div>
         <img class="footer-logo" src="assets/images/mosu-logo-white.png" alt="MOSU by Ana Silva" width="621" height="211" loading="lazy">
         <p>Preserved moss walls, signs and art.<br>Handmade in Miami.</p>
@@ -172,16 +162,40 @@
         <a href="https://instagram.com/mosubyanasilva" target="_blank" rel="noopener">Instagram</a>
       </div>
     </div>
-    <div class="container footer-bottom"><span>© 2026 MOSU by Ana Silva</span><span>Miami, Florida</span></div>
+    <div class="footer-bottom"><span>© 2026 MOSU by Ana Silva</span><span>Miami, Florida</span></div>
   </footer>
 
   <script>
+  {
     const nav=document.getElementById('nav');
-    const onScroll=()=>nav.classList.toggle('solid',scrollY>40);
-    addEventListener('scroll',onScroll,{passive:true});onScroll();
-    const t=document.querySelector('.nav-toggle');
-    t.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-open');t.setAttribute('aria-expanded',o)});
-    document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>{document.body.classList.remove('menu-open');t.setAttribute('aria-expanded',false)}));
+    const toggle=document.querySelector('.nav-toggle');
+    toggle.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-open');toggle.setAttribute('aria-expanded',o)});
+    document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>{document.body.classList.remove('menu-open');toggle.setAttribute('aria-expanded',false)}));
+
+    // Nav turns light once the dark hero has scrolled away; dark again over dark sections.
+    const darks=[...document.querySelectorAll('.hero,.process,.cta,.footer')];
+    const onNav=()=>{const y=40;nav.classList.toggle('solid',!darks.some(s=>{const r=s.getBoundingClientRect();return r.top<=y&&r.bottom>y}))};
+
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+    // Slow parallax: each shape drifts at its own speed relative to the centre of the screen.
+    const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const movers=[...document.querySelectorAll('[data-speed]')];
+    let ticking=false;
+    const drift=()=>{
+      const mid=innerHeight/2;
+      for(const el of movers){
+        const r=el.closest('section').getBoundingClientRect();
+        const d=(r.top+r.height/2)-mid;
+        el.style.setProperty('--drift',(d*parseFloat(el.dataset.speed)).toFixed(1)+'px');
+      }
+      ticking=false;
+    };
+    addEventListener('scroll',()=>{onNav();if(!still&&!ticking){ticking=true;requestAnimationFrame(drift)}},{passive:true});
+    addEventListener('resize',()=>{onNav();if(!still)drift()});
+    onNav();if(!still)drift();
+  }
   </script>
 </body>
 </html>
